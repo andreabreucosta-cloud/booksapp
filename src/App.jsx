@@ -270,7 +270,7 @@ export default function App() {
             Curated Non-Fiction · What Influential People Read
           </div>
           <h1 style={{ fontFamily: "'Playfair Display', Georgia, serif", fontSize: 34, fontWeight: 500, color: "#FAFAF7", lineHeight: 1.15, marginBottom: 6 }}>
-            The Briefing<span style={{ color: "#D4820E" }}>.</span>
+            Books Brains by Costa<span style={{ color: "#D4820E" }}>.</span>
           </h1>
           <p style={{ fontFamily: "system-ui, sans-serif", fontSize: 13, color: "#7A7770", lineHeight: 1.5, maxWidth: 500 }}>
             Politics, geopolitics & war, finance, AI, health & longevity — books that CEOs, investors, analysts, and thought leaders are actually reading.

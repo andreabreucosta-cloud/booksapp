@@ -1,7 +1,7 @@
 {
-  "name": "The Briefing",
-  "short_name": "Briefing",
-  "description": "Curated non-fiction books recommended by influential leaders",
+  "name": "Books Brains by Costa",
+  "short_name": "Books Brains",
+  "description": "Books Brains by Costa — curated non-fiction books recommended by influential leaders",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#EDEAE3",
